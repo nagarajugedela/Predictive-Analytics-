@@ -1,4 +1,6 @@
 # Bike Rental Demand Prediction Using Machine Learning and Power BI
+**Domain:** Data Analytics and Machine Learning
+<img width="1353" height="760" alt="Screenshot 2026-12-07 113500" src="https://github.com/user-attachments/assets/5f3e3afd-de27-4e9b-8ac8-0c3e4a4f01aa" />
 
 ## Project Overview
 
@@ -221,6 +223,5 @@ B.Tech – Computer Science and Engineering (AI & ML)
 
 **Project:** Thrainex Week 3 – Predictive Analytics Using Historical Data
 
-**Domain:** Data Analytics and Machine Learning
-<img width="1353" height="760" alt="Screenshot 2026-12-07 113500" src="https://github.com/user-attachments/assets/5f3e3afd-de27-4e9b-8ac8-0c3e4a4f01aa" />
+
 
